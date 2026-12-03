@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Артефакты сборки и бинарники
+*.bin
+*.out
+
+# Дампы памяти и сгенерированные файлы
+*.csv
+*.xml
+
+# Окружение и настройки редакторов
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+*.swp
+.DS_Store
