@@ -45,6 +45,10 @@ class VirtualMachine:
         elif opcode == OP_WRITE_MEM:
             addr = self.regs[cmd["D"]] + cmd["C"]
             self.data_mem[addr] = self.regs[cmd["B"]]
+        elif opcode == OP_GT:
+            left = self.regs[cmd["B"]]
+            right = self.data_mem[cmd["C"]]
+            self.regs[cmd["B"]] = int(left > right)
         else:
             raise ValueError(f"Команда не поддерживается: {opcode}")
 

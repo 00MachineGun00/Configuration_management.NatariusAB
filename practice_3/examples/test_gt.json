@@ -1,0 +1,11 @@
+[
+  {"op": "load_const", "B": 1, "C": 0},
+  {"op": "load_const", "B": 2, "C": 50},
+  {"op": "write_mem", "B": 2, "C": 0, "D": 1},
+  {"op": "load_const", "B": 3, "C": 75},
+  {"op": "gt", "B": 3, "C": 0},
+  {"op": "write_mem", "B": 3, "C": 1, "D": 1},
+  {"op": "load_const", "B": 4, "C": 25},
+  {"op": "gt", "B": 4, "C": 0},
+  {"op": "write_mem", "B": 4, "C": 2, "D": 1}
+]
